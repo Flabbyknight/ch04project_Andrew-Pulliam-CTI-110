@@ -1,0 +1,76 @@
+/* Name: Andrew Pulliam | Date: 02/23/2026 */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: grid;
+    grid-template-rows: auto auto 1fr auto;
+}
+
+header, footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    padding: 0;
+    background: #555;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+}
+
+nav a:hover {
+    background: #222;
+}
+
+main {
+    padding: 1rem;
+}
+
+#image-flex {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+#image-flex figure {
+    flex: 1 1 200px;
+    text-align: center;
+}
+
+img {
+    width: 100%;
+    height: auto;
+}
+
+/* Tablet */
+@media (min-width: 600px) {
+    body {
+        background-color: #f4f4f4;
+    }
+}
+
+/* Large Screens */
+@media (min-width: 992px) {
+    #image-flex {
+        justify-content: space-between;
+    }
+}
+
+/* Small Screens */
+@media (max-width: 599px) {
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+}
